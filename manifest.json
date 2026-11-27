@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-10-31",
+  "updated": "2026-11-27",
   "packs": [
     {
       "id": "rhinelab",
@@ -55,6 +55,19 @@
       "required": false,
       "updated": "2026-10-31",
       "notes": "修复：第一次给图层打关键帧时时间轴泳道自动展开（原来泳道开关藏在片段右键菜单里，打了帧时间轴没动静）；已手动收起过的不再强行弹开"
+    },
+    {
+      "id": "photocraft-engine",
+      "name": "PhotoCraft 引擎",
+      "desc": "修图功能（Rust + egui + wgpu）的原生引擎，首次进入时下载",
+      "version": "1.0",
+      "size": 35465170,
+      "sha256": "749b1cad8536cba3607b506b49a96b402059457d04e0811218e851288d8dbfaf",
+      "fileCount": 1,
+      "url": "https://github.com/151shi23/AshenFlameAssets/releases/download/v1.19/photocraft-engine-1.0.zip",
+      "installDir": "photocraft-engine",
+      "required": false,
+      "updated": "2026-11-27"
     }
   ]
 }
